@@ -12,6 +12,10 @@ on:
 permissions:
   contents: write
 
+# Release tag: windows-v7.0.0
+env:
+  BYTE_VERSION: 7.0.0
+
 # Latest push wins: per-folder web uploads used to queue stale runs behind
 # a 37-minute test run. Cancelling the older run is correct now.
 concurrency:

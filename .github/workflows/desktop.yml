@@ -1,7 +1,7 @@
 # © 2026 Apurba Laskar
 # Byte desktop builds: Windows (.zip + installer), macOS (.app zip + .dmg),
 # Linux (.tar.gz + AppImage) and an unsigned iPhone .ipa, all from this repo.
-# Every push to main builds them; a run on main also refreshes the GitHub Release.
+# MANUAL ONLY: start this workflow manually with workflow_dispatch.
 name: Byte desktop builds
 
 on:

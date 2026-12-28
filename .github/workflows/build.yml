@@ -1,4 +1,4 @@
-name: Build Byte 3.0 APK
+name: Build Byte 7.0 APK
 
 on:
   push:
@@ -63,7 +63,7 @@ jobs:
         if: github.ref == 'refs/heads/main'
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: v3.0.${{ github.run_number }}
+          tag_name: v7.0.${{ github.run_number }}
           name: Byte 3.0 (build ${{ github.run_number }})
           body: |
             Byte 3.0 — music app by Apurba Laskar (@Apurba003). All features, playback bugs fixed.
